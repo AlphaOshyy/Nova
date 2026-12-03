@@ -19,10 +19,11 @@ jobs:
           node --check script.js
           node --check award.js
           node --check artist.js
+          node --check artist-20261203-v2.js
           node --check motion.js
       - name: Verify site files
         run: |
-          for file in index.html artist.html style.css artist.css portfolio-v3.css motion.css CNAME sitemap.xml robots.txt; do
+          for file in index.html artist.html style.css artist.css artist-20261203-v2.css artist-20261203-v2.js portfolio-v3.css motion.css CNAME sitemap.xml robots.txt; do
             test -s "$file" || exit 1
           done
           grep -Fx 'oshantanusha.me' CNAME
