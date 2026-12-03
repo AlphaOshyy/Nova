@@ -6,17 +6,17 @@
 .nova-feature-art{min-height:340px;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;padding:clamp(22px,4vw,52px);background:#11122a}
 .nova-feature-art:before{content:"";position:absolute;inset:0;z-index:-2;background:repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,255,255,.055) 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(255,255,255,.055) 40px);mask-image:linear-gradient(black,transparent)}
 .nova-feature-music .nova-feature-art{background:radial-gradient(ellipse at 65% 20%,#33339b,#101128 70%)}
-.nova-feature-kyan .nova-feature-art{background:radial-gradient(ellipse at 75% 15%,#59401a,#17110d 75%)}
+
 .nova-feature-word{font:800 clamp(52px,7vw,102px)/.78 var(--display);letter-spacing:-.075em;color:#eaeaff;position:relative;z-index:1}
-.nova-feature-word span{color:#aaaaff}.nova-feature-kyan .nova-feature-word{color:#f4d183}.nova-feature-kyan .nova-feature-word span{color:#e69b42}
+.nova-feature-word span{color:#aaaaff}
 .nova-feature-art small{position:absolute;right:20px;top:22px;font:9px var(--mono);letter-spacing:.12em;color:#e1e1f0}
 .nova-feature-orbit{position:absolute;width:270px;height:270px;border:1px solid #8585dc;border-radius:50%;top:-72px;right:-40px;opacity:.4;box-shadow:0 0 0 32px #8585dc16,0 0 0 64px #8585dc0b}
 .nova-wave{display:flex;align-items:center;gap:6px;height:120px;position:absolute;top:22%;left:8%;right:8%;opacity:.65;transform:rotate(-8deg)}
 .nova-wave i{flex:1;min-width:2px;height:var(--h);background:#9c9cff;border-radius:20px;transform-origin:center;transition:transform .4s ease;transition-delay:var(--delay)}
 .nova-feature:hover .nova-wave i{transform:scaleY(1.35)}
-.nova-chain{position:absolute;display:flex;right:-40px;top:32%;transform:rotate(-32deg);opacity:.52}
-.nova-chain i{display:block;width:75px;height:46px;border:8px solid #b28b4b;border-radius:25px;margin-left:-12px;box-shadow:inset 0 0 0 1px #2d2115,0 3px 4px #0008}
-.nova-chain i:nth-child(even){transform:scaleY(.54)}
+
+
+
 .nova-feature-content{padding:clamp(24px,4vw,50px);display:flex;flex-direction:column;gap:16px;min-width:0}
 .nova-feature-content .eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:#b0b0bd;letter-spacing:.09em}
 .nova-status{border:1px solid #64649e;color:#c4c4ff;padding:5px 7px;font:9px var(--mono)}
@@ -41,3 +41,5 @@
 @media(max-width:800px){.nova-feature{grid-template-columns:1fr}.nova-feature-art{min-height:280px}.nova-career-grid{grid-template-columns:1fr}.nova-feature-content{padding:25px}.nova-feature-word{font-size:clamp(65px,12vw,100px)}}
 @media(max-width:440px){.nova-feature-art{min-height:235px}.nova-feature-content dl div{grid-template-columns:65px 1fr}.nova-feature-content .eyebrow{font-size:9px}.nova-feature-link{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body,a,button,.identity-name{cursor:auto!important}.cursor,.cursor-trail,.nova-field{display:none!important}.reveal,.nova-title span{opacity:1!important;transform:none!important}.nova-feature:hover .nova-wave i{transform:none}.ticker-track{animation:none!important}*{transition-duration:.01ms!important}}
+
+.nova-teaser{justify-content:center;align-items:flex-start;min-height:240px}.nova-coming{font:13px var(--mono)!important;letter-spacing:.22em;color:#c9c9ff!important;display:flex;align-items:center;gap:12px}.nova-coming i{width:8px;height:8px;border-radius:50%;background:#9292ff;box-shadow:0 0 16px #9292ff}

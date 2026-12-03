@@ -1,0 +1,40 @@
+/* Shared cinematic motion layer. No external dependencies. */
+:root{--motion-ease:cubic-bezier(.22,1,.36,1)}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:nova-page-out .32s ease both}
+::view-transition-new(root){animation:nova-page-in .48s var(--motion-ease) both}
+@keyframes nova-page-out{to{opacity:0;transform:translateY(-12px) scale(.985)}}
+@keyframes nova-page-in{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+.motion-skip{position:fixed;top:-100px;left:16px;z-index:2000;background:#eee;color:#111;padding:12px}.motion-skip:focus{top:12px}
+.motion-enter{animation:nova-enter .8s var(--motion-ease) both;animation-delay:var(--motion-delay,0ms)}
+@keyframes nova-enter{from{opacity:.18;translate:0 22px;clip-path:inset(0 0 12% 0)}to{opacity:1;translate:0 0;clip-path:inset(0)}}
+.motion-hero{animation:nova-hero-in .85s var(--motion-ease) both;animation-delay:var(--motion-delay,0ms)}
+@keyframes nova-hero-in{from{opacity:.12;translate:0 18px}to{opacity:1;translate:0 0}}
+.motion-spotlight{position:relative;isolation:isolate}
+.motion-spotlight::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:0;background:radial-gradient(350px circle at var(--spot-x,50%) var(--spot-y,50%),#7777ff18,transparent 72%);transition:opacity .35s}
+.motion-spotlight:hover::before{opacity:1}
+.nova-feature-art .nova-wave i{animation:nova-wave .95s ease-in-out alternate infinite;animation-delay:calc(-1 * var(--delay));animation-play-state:paused}
+.nova-feature-art.motion-visible .nova-wave i{animation-play-state:running}
+@keyframes nova-wave{from{scale:1 .67}to{scale:1 1.15}}
+.nova-coming i{animation:nova-breathe 2.5s ease-in-out infinite}
+@keyframes nova-breathe{50%{opacity:.45;scale:.75}}
+.hello-cover{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:0;border:1px solid #ffffff24;margin:0 0 48px;background:#100d11;min-width:0;scroll-margin-top:90px;overflow:hidden}
+.hello-video{position:relative;aspect-ratio:16/9;min-width:0;background:#13090c;isolation:isolate;overflow:hidden}
+.hello-art{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:8%;background:radial-gradient(ellipse at 90% 20%,#6a222b,transparent 55%),linear-gradient(145deg,#11080a,#2d0f18);transition:scale .75s var(--motion-ease)}
+.hello-art:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(135deg,transparent 0 32px,#ffffff07 33px 34px);mask-image:linear-gradient(90deg,transparent,black)}
+.hello-title-art{font:clamp(42px,7.5vw,108px)/.83 Anton,Impact,sans-serif;color:#fff1e9;text-transform:uppercase;letter-spacing:-.045em;text-shadow:0 8px 35px #0008;position:relative;z-index:1}
+.hello-title-art em{font-style:normal;color:#ff686b}.hello-art small{margin-top:20px;font:10px/1.5 Inter,sans-serif;letter-spacing:.17em;color:#edc1be;z-index:1}
+.hello-play{position:absolute;z-index:2;right:7%;bottom:8%;display:flex;align-items:center;gap:9px;border:1px solid #ffffff66;background:#16090dd9;color:#fff;padding:14px 18px;font:700 11px Inter,sans-serif;cursor:pointer!important;transition:background .25s,scale .25s}
+.hello-play:hover{background:#b82d3c;scale:1.06}
+.hello-play:focus-visible,.hello-info a:focus-visible{outline:2px solid #ff9999;outline-offset:4px}
+.hello-video:hover .hello-art{scale:1.035}
+.hello-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hello-info{padding:clamp(22px,4vw,50px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:17px;color:#f6eeeb}
+.hello-info h3{font:clamp(42px,6vw,82px)/.95 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.hello-info p:not(.eyebrow){color:#c4b6bb;font-size:14px;line-height:1.7}
+.hello-info a{display:inline-flex;gap:16px;align-items:center;padding:13px 16px;border:1px solid #ffffff35;font:700 10px Inter,sans-serif;letter-spacing:.08em;transition:background .25s,border-color .25s}
+.hello-info a:hover{background:#b82d3c33;border-color:#ff686b}
+#hello-babe .eyebrow{color:#ff8c8e}
+@media(max-width:760px){.hello-cover{grid-template-columns:1fr}.hello-info h3{font-size:54px}.hello-title-art{font-size:clamp(48px,11vw,86px)}.hello-play{padding:10px 12px;font-size:10px}.hello-info{padding:26px}}
+@media(max-width:400px){.hello-play span:last-child{display:none}.hello-art small{font-size:8px}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root),.motion-enter,.motion-hero,.nova-coming i,.nova-feature-art .nova-wave i{animation:none!important}.motion-spotlight::before{display:none}.hello-art,.hello-play{transition:none!important}.hello-video:hover .hello-art,.hello-play:hover{scale:1}}
