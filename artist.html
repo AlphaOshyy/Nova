@@ -22,12 +22,12 @@
 <script defer src="artist.js"></script>
 <script defer src="motion.js"></script>
 </head>
-<body>
+<body class="artist-cinematic">
 <a class="motion-skip" href="#music">Skip to music</a><div class="grain" aria-hidden="true"></div>
 <nav>
 <a class="logo" href="index.html">NOVA</a>
 <div class="nav-right">
-<a href="#music">MUSIC</a>
+<a href="#hello-babe">COVER</a><a href="#music">MUSIC</a>
 <a href="#about">ABOUT</a>
 <a href="#connect">CONNECT</a>
 <a class="back" href="index.html">NOVA / SOFTWARE</a>
@@ -35,11 +35,11 @@
 </nav>
 
 <main>
-<section class="hero">
+<section class="hero" id="artist-top"><div class="artist-orbits" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="hero-copy">
 <p class="eyebrow">ARTIST PROFILE / 2026</p>
 <div class="status"><i></i> NEW MUSIC IN DEVELOPMENT</div>
-<h1>YOUNG<br><span>NOVA</span></h1>
+<h1 aria-label="Young Nova"><span class="title-mask"><b>YOUNG</b></span><span class="title-mask"><b>NOVA</b></span></h1>
 <p class="intro">ARTIST / RAPPER / CREATIVE</p>
 <p class="hero-note">Music, visuals and stories from Oshan Tanusha.</p>
 <div class="actions">
@@ -48,13 +48,13 @@
 </div>
 </div>
 <div class="artist-frame">
-<img src="assets/young-nova.jpg" alt="Young Nova artist portrait" class="artist-photo" onerror="this.classList.add('missing')">
+<img src="assets/young-nova.jpg" alt="Young Nova artist portrait" fetchpriority="high" decoding="async" class="artist-photo" onerror="this.classList.add('missing')">
 <div class="photo-placeholder"><span>ADD ARTIST PHOTO</span><small>assets/young-nova.jpg</small></div>
 <div class="frame-label top">YOUNG NOVA / 01</div>
-<div class="frame-label bottom">OSHAN TANUSHA / NOVA</div>
+<div class="frame-label bottom">OSHAN TANUSHA / NOVA</div><div class="portrait-scan" aria-hidden="true"></div>
 </div>
-</section>
-
+<a class="artist-scroll" href="#music">↓ &nbsp; EXPLORE THE SOUND</a></section>
+<div class="artist-marquee" aria-hidden="true"><div><span>YOUNG NOVA</span><i>✳</i><span>INDEPENDENT ARTIST</span><i>✳</i><span>MUSIC / VISUALS</span><i>✳</i><span>SRI LANKA</span><i>✳</i><span>YOUNG NOVA</span><i>✳</i><span>INDEPENDENT ARTIST</span><i>✳</i><span>MUSIC / VISUALS</span><i>✳</i><span>SRI LANKA</span><i>✳</i></div></div>
 <section id="music" class="music">
 <p class="eyebrow">01 / MUSIC</p>
 <div class="section-title">
@@ -62,17 +62,17 @@
 <p>Explore my short cover and two upcoming music projects.</p>
 </div>
 
-<article class="hello-cover" id="hello-babe" aria-labelledby="hello-title"><div class="hello-video" id="hello-video"><div class="hello-art" aria-hidden="true"><span class="hello-noise"></span><span class="hello-title-art">hello<br><em>Babe</em></span><small>YOUNG NOVA / SHORT COVER</small></div><button class="hello-play" id="hello-play" type="button" aria-label="Play Hello Babe short cover"><span aria-hidden="true">▶</span><span>PLAY COVER</span></button></div><div class="hello-info"><p class="eyebrow">01 / FEATURED COVER</p><h3 id="hello-title">Hello Babe.</h3><p>Short cover by Young Nova.</p><a href="https://www.youtube.com/watch?v=iUvZY9Nsc5w" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE <span aria-hidden="true">↗</span></a></div></article>
-<article class="release release-young">
+<div class="music-jump"><a href="#hello-babe">01 / HELLO BABE ↘</a><a href="#young">02 / YOUNG ↘</a><a href="#veil">03 / VEIL ↘</a></div><article class="hello-cover" id="hello-babe" aria-labelledby="hello-title"><div class="hello-video" id="hello-video"><div class="hello-art" aria-hidden="true"><span class="hello-noise"></span><span class="hello-title-art">hello<br><em>Babe</em></span><small>YOUNG NOVA / SHORT COVER</small></div><img class="hello-thumbnail" src="https://i.ytimg.com/vi/iUvZY9Nsc5w/maxresdefault.jpg" alt="Hello Babe short cover video thumbnail" width="1280" height="720" loading="lazy" decoding="async"><button class="hello-play" id="hello-play" type="button" aria-label="Play Hello Babe short cover"><span aria-hidden="true">▶</span><span>PLAY COVER</span></button></div><div class="hello-info"><p class="eyebrow">01 / FEATURED COVER</p><h3 id="hello-title">Hello Babe.</h3><p>Short cover by Young Nova.</p><a href="https://www.youtube.com/watch?v=iUvZY9Nsc5w" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE <span aria-hidden="true">↗</span></a></div></article>
+<article class="release release-young" id="young">
 <div class="release-cover" data-artwork>
 <img src="assets/AlbumArts/YOUNG/YOUNG — YOUNG NOVA album cover.png" alt="YOUNG by Young Nova album cover" loading="lazy" decoding="async">
-<span>SELECT A TRACK</span>
-<small class="artwork-label">YOUNG / ALBUM ARTWORK</small>
+<span>SELECT A TRACK</span><button class="art-expand" type="button" aria-label="View full artwork">↗</button>
+<small class="artwork-label" aria-live="polite">YOUNG / ALBUM ARTWORK</small>
 </div>
 <div class="release-info">
 <div class="release-heading"><div><p class="kicker">YOUNG NOVA</p><h3>YOUNG</h3></div><strong>COMING SOON</strong></div>
 <p class="release-copy">A six-track project built around youth, ambition, nights, money and the pressure behind the image.</p>
-<div class="tracklist">
+<div class="track-tools"><span>TRACK ARTWORK / 06</span><button class="art-reset" type="button">ALBUM COVER ↺</button></div><div class="tracklist">
 <button class="track" type="button" aria-pressed="false" data-track="DIRTY POCKETS" data-art="assets/AlbumArts/YOUNG/DIRTY POCKETS single cover.png"><b>01</b><span>DIRTY POCKETS</span><img src="assets/AlbumArts/YOUNG/DIRTY POCKETS single cover.png" alt="DIRTY POCKETS artwork" loading="lazy" decoding="async"></button>
 <button class="track" type="button" aria-pressed="false" data-track="GIRLS ON MY PHONE" data-art="assets/AlbumArts/YOUNG/YOUNG NOVA  -- Girls on MY PHONE single cover.png"><b>02</b><span>GIRLS ON MY PHONE</span><img src="assets/AlbumArts/YOUNG/YOUNG NOVA  -- Girls on MY PHONE single cover.png" alt="GIRLS ON MY PHONE artwork" loading="lazy" decoding="async"></button>
 <button class="track" type="button" aria-pressed="false" data-track="BANDS ON ME" data-art="assets/AlbumArts/YOUNG/YOUNG NOVA — BANDS ON ME single cover.png"><b>03</b><span>BANDS ON ME</span><img src="assets/AlbumArts/YOUNG/YOUNG NOVA — BANDS ON ME single cover.png" alt="BANDS ON ME artwork" loading="lazy" decoding="async"></button>
@@ -83,16 +83,16 @@
 </div>
 </article>
 
-<article class="release release-veil">
+<article class="release release-veil" id="veil">
 <div class="release-cover" data-artwork>
 <img src="assets/AlbumArts/VEIL/VEIL album cover.png" alt="VEIL by Young Nova album cover" loading="lazy" decoding="async">
-<span>SELECT A TRACK</span>
-<small class="artwork-label">VEIL / ALBUM ARTWORK</small>
+<span>SELECT A TRACK</span><button class="art-expand" type="button" aria-label="View full artwork">↗</button>
+<small class="artwork-label" aria-live="polite">VEIL / ALBUM ARTWORK</small>
 </div>
 <div class="release-info">
 <div class="release-heading"><div><p class="kicker">YOUNG NOVA</p><h3>VEIL</h3></div><strong>COMING SOON</strong></div>
 <p class="release-copy">A darker six-track project about chains, distance, altered realities and breaking through what hides the truth.</p>
-<div class="tracklist">
+<div class="track-tools"><span>TRACK ARTWORK / 06</span><button class="art-reset" type="button">ALBUM COVER ↺</button></div><div class="tracklist">
 <button class="track" type="button" aria-pressed="false" data-track="CHAINLESS" data-art="assets/AlbumArts/VEIL/CHAINLESS single cover.png"><b>01</b><span>CHAINLESS</span><img src="assets/AlbumArts/VEIL/CHAINLESS single cover.png" alt="CHAINLESS artwork" loading="lazy" decoding="async"></button>
 <button class="track" type="button" aria-pressed="false" data-track="BEYOND THE SKY" data-art="assets/AlbumArts/VEIL/Beyond the Sky single cover.png"><b>02</b><span>BEYOND THE SKY</span><img src="assets/AlbumArts/VEIL/Beyond the Sky single cover.png" alt="BEYOND THE SKY artwork" loading="lazy" decoding="async"></button>
 <button class="track" type="button" aria-pressed="false" data-track="NO GRAVITY" data-art="assets/AlbumArts/VEIL/YOUNG NOVA — NO GRAVITY album cover.png"><b>03</b><span>NO GRAVITY</span><img src="assets/AlbumArts/VEIL/YOUNG NOVA — NO GRAVITY album cover.png" alt="NO GRAVITY artwork" loading="lazy" decoding="async"></button>
@@ -124,8 +124,8 @@
 <a href="https://www.instagram.com/oshyynova/" target="_blank" rel="noopener"><span>IG</span><strong>INSTAGRAM</strong><small>@oshyynova</small></a>
 </div>
 </section>
-</main>
+<div class="artist-endmark" aria-hidden="true">YOUNG<span>NOVA.</span></div></main><dialog id="art-dialog" aria-labelledby="art-label"><div class="art-modal-head"><p id="art-label">ALBUM ARTWORK</p><button type="button" id="art-close" aria-label="Close artwork">×</button></div><img id="art-full" alt="Album artwork"><div class="art-modal-controls"><button id="art-prev" type="button">← PREVIOUS</button><span id="art-count" aria-live="polite"></span><button id="art-next" type="button">NEXT →</button></div></dialog>
 
-<footer><span>YOUNG NOVA</span><span>OSHAN TANUSHA</span><span>© 2026</span></footer>
+<footer><a href="#artist-top">YOUNG NOVA / TOP ↑</a><span>OSHAN TANUSHA</span><span>© 2026</span></footer>
 </body>
 </html>
