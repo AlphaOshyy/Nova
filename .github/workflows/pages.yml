@@ -15,14 +15,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Validate JavaScript syntax
-        run: |
-          node --check script.js
-          node --check award.js
-          node --check artist.js
-          node --check motion.js
+        run: node --check nova-v4.js
       - name: Verify site files
         run: |
-          for file in index.html artist.html style.css artist.css portfolio-v3.css motion.css CNAME sitemap.xml robots.txt; do
+          for file in index.html artist.html nova-v4.css nova-v4.js CNAME sitemap.xml robots.txt; do
             test -s "$file" || exit 1
           done
           grep -Fx 'oshantanusha.me' CNAME
+      - name: Check portfolio HTML anchors and local assets
+        run: |
+          python3 tests/validate_site.py
