@@ -1,11 +1,26 @@
-# NOVA 4.0
-## Implemented
-- New responsive editorial portfolio and separate artist experience, shared design tokens and motion system.
-- Original portraits, BLVND site link and optional live preview, NYX browser interaction, MusicLink coming soon teaser, four concept demos, education and contact.
-- Hello Babe on-demand video, YOUNG and VEIL album artwork selection with race-safe loading and accessible selected states.
-- Native cursor, progressive animations, scroll progress, reduced-motion preference, keyboard controls and responsive layouts.
-- Keep unreleased project details off the public site. Preserve GitHub Pages and custom domain.
-## Remaining
-- Verify actual rendering at desktop and phone widths, third-party embedding and all external links.
-- Compress original album artwork after visual quality review.
-- Add an approved public CV with private contact information reviewed.
+# NOVA 3.0 roadmap
+
+## Implemented in this update
+- Refresh professional identity and direct artist navigation.
+- Present MusicLink as a coming soon teaser; retain BLVND, NYX and existing demos.
+- Add education and entrepreneurial experience; keep future projects clearly labeled.
+- Move previously injected work/artist content into HTML, fix artist script scope, improve boot and reduced-motion behavior.
+- Align canonical metadata and sitemap to oshantanusha.me.
+
+## Next iterations
+- Add approved project screenshots, verified live demo links and case-study outcomes when ready.
+- Add a downloadable, approved CV.
+- Convert oversized album artwork to optimized WebP/AVIF and check visual fidelity; retain original artwork.
+- Review full browser behavior on mobile and desktop, keyboard navigation, reduced motion and Lighthouse metrics.
+- Refine motion and loading based on measurements before adding more effects.
+
+Do not publish private repository links, unreleased event details, or unverified claims.
+
+## Motion and music update
+- Add Hello Babe short cover with on-demand YouTube playback and an external video link.
+- Add progressive page transitions, viewport-triggered entrance animations, hover effects and reduced-motion support.
+- Keep unreleased project details out of the public showcase.
+
+## Restored visual direction
+- Restored the 3.1 typography, particle fields, interactive cursor, boot sequence and original project layout at the owner's request.
+- Retained the automatic Pages deployment and added local asset checks.
