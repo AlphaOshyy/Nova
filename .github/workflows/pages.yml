@@ -1,4 +1,4 @@
-name: Deploy NOVA to GitHub Pages
+name: Validate NOVA
 
 on:
   push:
@@ -7,28 +7,22 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  validate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Upload site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Validate JavaScript syntax
+        run: |
+          node --check script.js
+          node --check award.js
+          node --check artist.js
+          node --check motion.js
+      - name: Verify site files
+        run: |
+          for file in index.html artist.html style.css artist.css portfolio-v3.css motion.css CNAME sitemap.xml robots.txt; do
+            test -s "$file" || exit 1
+          done
+          grep -Fx 'oshantanusha.me' CNAME
