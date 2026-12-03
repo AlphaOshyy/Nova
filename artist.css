@@ -148,3 +148,6 @@ main{position:relative;z-index:1}.hero-copy,.artist-frame,.release,.about-grid,.
 .socials a:after{content:'';position:absolute;left:0;bottom:0;width:100%;height:2px;background:#2F2FE4;transform:scaleX(0);transform-origin:left;transition:transform .35s ease;box-shadow:0 0 14px rgba(47,47,228,.6)}
 .socials a:hover:after{transform:scaleX(1)}
 @media(max-width:900px){.nav-right{border:0;background:none;box-shadow:none;padding:0;backdrop-filter:none}.nav-right .back{padding:7px 10px}.hero:before{display:none}.hero-copy:before{margin-bottom:14px}}
+
+@media(prefers-reduced-motion:reduce){body,a,button{cursor:auto!important}.nova-cursor,.nova-cursor-trail,.nova-field{display:none!important}.reveal{opacity:1!important;transform:none!important}html{scroll-behavior:auto}}
+:focus-visible{outline:2px solid #aaaaff;outline-offset:4px}

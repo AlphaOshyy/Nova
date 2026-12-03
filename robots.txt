@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alphaoshyy.github.io/Nova/sitemap.xml
+Sitemap: https://oshantanusha.me/sitemap.xml
